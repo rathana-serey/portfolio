@@ -58,7 +58,7 @@ function App() {
             <motion.div initial="hidden" animate="visible" variants={reveal}>
               {/* <div className="availability"><span className="pulse" /> OPEN TO INTERNSHIP OPPORTUNITIES</div> */}
               {/* 👇 PROFILE PICTURE */}
-              <img src="/profile.jpg" alt="Rathana" className="hero-avatar" />
+              <img src="/profile.png" alt="Rathana" className="hero-avatar" />
               <p className="hero-kicker">HELLO, WORLD. I'M</p>
               <h1>Rathana<span className="accent">.</span></h1>
               <h2 className="hero-role">Backend <span>Developer</span></h2>
