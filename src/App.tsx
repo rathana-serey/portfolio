@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import {
   ArrowDown, ArrowRight, ArrowUpRight, Github, Linkedin, Mail,
-  Menu, X, Code2, Database, Server, Terminal, Braces, Layers3, GraduationCap,
+  Menu, X, Code2, Database, Server, Terminal, Braces, Layers3, GraduationCap, Send,
 } from 'lucide-react'
 import {
   profile,
@@ -61,7 +61,7 @@ function App() {
               <img src="/profile.png" alt="Rathana" className="hero-avatar" />
               <p className="hero-kicker">HELLO, WORLD. I'M</p>
               <h1>Rathana<span className="accent">.</span></h1>
-              <h2 className="hero-role">Backend <span>Developer</span></h2>
+              <h2 className="hero-role">Full-Stack <span>Developer</span></h2>
               <p className="hero-description">{profile.intro}</p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">Explore my work <ArrowDown size={16} /></a>
@@ -94,7 +94,7 @@ function App() {
               <div className="code-content">
                 <p><i>01</i><b>const</b> developer = {'{'}</p>
                 <p><i>02</i>&nbsp;&nbsp;name: <em>'Rathana'</em>,</p>
-                <p><i>03</i>&nbsp;&nbsp;role: <em>'Backend Developer'</em>,</p>
+                <p><i>03</i>&nbsp;&nbsp;role: <em>'Full-Stack Developer'</em>,</p>
                 <p><i>04</i>&nbsp;&nbsp;focus: [</p>
                 <p><i>05</i>&nbsp;&nbsp;&nbsp;&nbsp;<strong>'APIs'</strong>, <strong>'Databases'</strong>,</p>
                 <p><i>06</i>&nbsp;&nbsp;&nbsp;&nbsp;<strong>'Problem Solving'</strong></p>
@@ -105,7 +105,7 @@ function App() {
             </div>
             <div className="float-chip chip-api"><Braces size={15} /> REST APIs</div>
             <div className="float-chip chip-db"><Database size={15} /> Database</div>
-            <div className="float-chip chip-server"><Server size={15} /> Backend</div>
+              <div className="float-chip chip-server"><Server size={15} /> Full-Stack</div>
           </motion.div>
           <a className="scroll-hint" href="#about"><span /> SCROLL TO EXPLORE <ArrowDown size={13} /></a>
         </section>
@@ -117,7 +117,7 @@ function App() {
               <div className="about-icon"><Code2 size={26} /></div>
               <h3>Building the logic<br /><span>behind the experience.</span></h3>
               <p>{profile.about}</p>
-              <p className="muted">My current focus is writing clean, maintainable code and understanding how production backend systems work.</p>
+              <p className="muted">My current focus is growing across frontend and backend development while writing clean, maintainable code.</p>
             </motion.div>
             <div className="about-facts">
               <div className="fact-card"><span className="fact-number">01</span><h4>API Development</h4><p>Designing endpoints and connecting applications through clear API contracts.</p></div>
@@ -142,7 +142,7 @@ function App() {
         </section>
 
         <section className="section-wrap projects-section" id="projects">
-          <SectionTitle eyebrow="03 / SELECTED WORK" title="Projects in progress." description="A selection of academic and personal work. Open each repository to explore the code and implementation." />
+          <SectionTitle eyebrow="03 / SELECTED WORK" title="Projects and experience." description="Personal, learning, and internship work across web development. Project details and links are included where available." />
           <div className="projects-list">
             {projects.map(project => <motion.article className="project-card" key={project.number} variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
               <div className="project-number">{project.number}</div>
@@ -152,7 +152,7 @@ function App() {
                 <p>{project.description}</p>
                 <div className="project-tags">{project.stack.map(tag => <span key={tag}>{tag}</span>)}</div>
               </div>
-              <a className="project-link" href={project.github} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} GitHub`}><ArrowUpRight /></a>
+              {project.github ? <a className="project-link" href={project.github} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} GitHub`}><ArrowUpRight /></a> : <span className="project-link project-link-disabled" aria-label="Project link not added"><ArrowUpRight /></span>}
             </motion.article>)}
           </div>
           
@@ -196,7 +196,7 @@ function App() {
         </section>
 
         <section className="section-wrap journey-section" id="journey">
-          <SectionTitle eyebrow="05 / MY JOURNEY" title="Always moving forward." description="The path I'm taking to grow as a backend engineer." />
+          <SectionTitle eyebrow="05 / MY JOURNEY" title="Always moving forward." description="My internship experience and the skills I'm building across web development." />
           <div className="timeline">
             {journey.map((item, index) => <motion.div className="timeline-item" key={item.title} variants={reveal} initial="hidden" whileInView="visible" viewport={{ once: true }}>
               <div className="timeline-marker">{String(index + 1).padStart(2, '0')}</div>
@@ -210,10 +210,11 @@ function App() {
             <div className="contact-orb" />
             <span className="eyebrow">06 / CONTACT</span>
             <h2>Have a project<br />or opportunity<span className="accent">?</span></h2>
-            <p>I'm open to learning opportunities, collaboration, and backend developer internships. Let's connect.</p>
+            <p>I'm open to learning opportunities, collaboration, and frontend, backend, or full-stack internships. Let's connect.</p>
             <a className="button button-primary" href={`mailto:${profile.email}`}>Say hello <ArrowUpRight size={16} /></a>
             <div className="contact-details">
               <a href={`mailto:${profile.email}`}><Mail size={16} /> {profile.email}</a>
+              <a href={profile.telegram} target="_blank" rel="noreferrer"><Send size={16} /> Telegram: {profile.telegramLabel}</a>
               <span>{profile.location}</span>
             </div>
           </div>
