@@ -7,7 +7,7 @@ export const profile = {
   email: 'sereyrathana996@gmail.com',
   telegram: 'https://t.me/+85581408996',
   telegramLabel: '+855 81 408 996',
-  github: 'https://github.com/sereyrathana996-prog',
+  github: 'https://github.com/rathana-serey',
   linkedin: 'https://www.linkedin.com/in/rathana-serey-230071238/',
   resume: '/resume.pdf',
   intro: 'I build responsive web experiences and backend services, with hands-on experience in Laravel, REST APIs, and relational databases.',
@@ -29,7 +29,7 @@ export const projects = [
     description: 'A Laravel tour booking website featuring tour discovery, destination and guide pages, and ABA PayWay payment integration. Developed as part of an internship team project with Kru IT Solution.',
     stack: ['Laravel', 'ABA PayWay'],
     status: 'Internship project',
-    github: 'https://github.com/sereyrathana996-prog/tour-trip-back-sun-2-laravel',
+    github: 'https://github.com/rathana-serey/tour-trip-back-sun-2-laravel',
     demo: '',
   },
   {
@@ -39,7 +39,7 @@ export const projects = [
     description: 'A responsive personal portfolio built to present my profile, skills, internship experience, and projects. It features animated sections, project repository links, and direct email and Telegram contact options.',
     stack: ['React', 'TypeScript', 'CSS', 'Vite'],
     status: 'Live portfolio',
-    github: 'https://github.com/sereyrathana996-prog/portfolio',
+    github: 'https://github.com/rathana-serey/portfolio',
     demo: '',
   },
   {
@@ -49,7 +49,7 @@ export const projects = [
     description: 'A food ordering and e-commerce platform where customers can browse meals, manage their cart, place and track orders, and manage their account. Administrators can manage products, categories, orders, users, reports, and stock.',
     stack: ['PHP 8.3+', 'Laravel 13', 'Blade', 'Livewire 4', 'Alpine.js', 'Tailwind CSS', 'Chart.js', 'SQLite / MySQL'],
     status: 'Repository available',
-    github: 'https://github.com/sereyrathana996-prog/food-ecommerce',
+    github: 'https://github.com/rathana-serey/food-ecommerce',
     demo: '',
   },
   {
@@ -59,7 +59,7 @@ export const projects = [
     description: 'A bilingual peer-to-peer rental platform with role-based dashboards, asset listings and booking workflows, Bakong KHQR payments, and inspection-based security deposit management.',
     stack: ['Blade', 'HTML', 'CSS', 'Tailwind CSS', 'Vite', 'PHP 8.2+', 'Laravel 12', 'Laravel Sanctum', 'MySQL'],
     status: 'Repository available',
-    github: 'https://github.com/sereyrathana996-prog/rental-platform',
+    github: 'https://github.com/rathana-serey/rental-platform',
     demo: '',
   },
   {
@@ -69,7 +69,7 @@ export const projects = [
     description: 'A full-stack library application with role-based access for administrators, librarians, and members. It supports book circulation, borrowing approvals, reservations, notifications, overdue fines, and read-only library reports.',
     stack: ['Java', 'Spring Boot', 'Thymeleaf', 'JavaScript', 'MySQL'],
     status: 'Repository available',
-    github: 'https://github.com/sereyrathana996-prog/book-library-management-system',
+    github: 'https://github.com/rathana-serey/book-library-management-system',
     demo: '',
   },
 ]
